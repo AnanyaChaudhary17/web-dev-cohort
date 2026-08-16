@@ -1,4 +1,4 @@
-// Primitive => call by value
+// # Primitive => call by value
 // 7 types : String, Number, Boolean, null, undefined, Symbol, BigInt
 
  const score = 100
@@ -20,7 +20,7 @@
 // Array, Objects, Functions
 
 const heros = ["shaktiman", "naagraj","doga"]
-let muObj = {
+let myObj = {
     name: "ananya",
     age: 21,
 }
